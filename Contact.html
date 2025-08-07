@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exclusive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#ef4444",
+                        secondary: "#000055",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body>
+    <section class="HomePage">
+        <!-- Top Banner -->
+        <div
+            class="bg-black w-full py-3 px-4 flex flex-col md:flex-row items-center justify-center md:justify-between text-white text-sm md:text-base relative z-10">
+            <p class="text-center mb-2 md:mb-0">
+                Summer Sale For All Swim Suits And Free Express Delivery –
+                <span class="font-semibold text-yellow-400">OFF 50%</span>!
+                <button class="underline font-bold ml-1 hover:text-yellow-300 transition">Shop Now</button>
+            </p>
+            <div class="absolute top-2 right-4 md:static">
+                <select
+                    class="bg-black border border-gray-600 text-white px-2 py-1 rounded focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Gujarati</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Header Navbar -->
+        <header class="w-full border-b shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center py-4">
+
+                    <!-- Logo -->
+                    <div class="text-2xl font-bold text-gray-900">Exclusive</div>
+
+                    <!-- Desktop Nav Links -->
+                    <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-700">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="Contact.html" class="nav-link">Contact</a>
+                        <a href="About.html" class="nav-link">About</a>
+                        <a href="signup.html" class="nav-link">Sign Up</a>
+                    </nav>
+
+                    <!-- Right Section -->
+                    <div class="flex items-center space-x-4">
+
+                        <!-- Search -->
+                        <div class="hidden md:flex items-center bg-gray-100 rounded-md px-3 py-1">
+                            <input type="text" placeholder="Search..."
+                                class="bg-transparent outline-none text-sm w-40 placeholder:text-gray-500" />
+                            <i class="fas fa-search text-gray-600"></i>
+                        </div>
+
+                        <!-- Icons -->
+                        <div class="flex items-center space-x-3 text-xl text-gray-700">
+                            <i class="fas fa-heart hover:text-red-600 cursor-pointer"></i>
+                            <i class="fas fa-cart-shopping hover:text-green-600 cursor-pointer"></i>
+                        </div>
+
+                        <!-- Hamburger Button -->
+                        <button id="menuToggle" class="md:hidden text-2xl ml-2">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-2">
+                <a href="#" class="block nav-link">Home</a>
+                <a href="#" class="block nav-link">Contact</a>
+                <a href="#" class="block nav-link">About</a>
+                <a href="#" class="block nav-link">Sign Up</a>
+
+                <div class="flex items-center bg-gray-100 rounded-md px-3 py-1 mt-2">
+                    <input type="text" placeholder="Search..."
+                        class="bg-transparent outline-none text-sm w-full placeholder:text-gray-500" />
+                    <i class="fas fa-search text-gray-600"></i>
+                </div>
+
+                <div class="flex space-x-4 text-xl text-gray-700 pt-2">
+                    <i class="fas fa-heart hover:text-red-600 cursor-pointer"></i>
+                    <i class="fas fa-cart-shopping hover:text-green-600 cursor-pointer"></i>
+                </div>
+            </div>
+        </header>
+
+
+
+
+
+
+
+
+
+
+        <div class="max-w-6xl md:mx-auto my-20 mx-6">
+
+            <!-- Breadcrumb -->
+            <div class="text-sm text-gray-500 mb-6">
+                <a href="#" class="hover:text-black">Home</a> /
+                <span class="text-black font-medium">Contact</span>
+            </div>
+
+            <!-- Main Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Contact Info Cards -->
+                <div class="space-y-6 col-span-1">
+
+                    <!-- Call Us -->
+                    <div class="bg-white p-6 rounded shadow-sm border">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold">Call To Us</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 mt-3">We are available 24/7, 7 days a week.</p>
+                        <p class="text-sm mt-1 font-medium text-black">Phone: +8801611112222</p>
+                    </div>
+
+                    <!-- Write to Us -->
+                    <div class="bg-white p-6 rounded shadow-sm border">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold">Write To US</h3>
+                        </div>
+                        <p class="text-sm text-gray-600 mt-3">
+                            Fill out our form and we will contact you within 24 hours.
+                        </p>
+                        <p class="text-sm mt-1">Emails: <br />
+                            <span class="font-medium text-black">customer@exclusive.com</span><br />
+                            <span class="font-medium text-black">support@exclusive.com</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-span-2 bg-white p-6 rounded shadow-sm border">
+                    <form class="space-y-4">
+                        <!-- Top Inputs -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <input type="text" placeholder="Your Name *"
+                                class="w-full px-4 py-2 border rounded text-sm focus:outline-none focus:ring-1 focus:ring-red-500">
+                            <input type="email" placeholder="Your Email *"
+                                class="w-full px-4 py-2 border rounded text-sm focus:outline-none focus:ring-1 focus:ring-red-500">
+                            <input type="tel" placeholder="Your Phone *"
+                                class="w-full px-4 py-2 border rounded text-sm focus:outline-none focus:ring-1 focus:ring-red-500">
+                        </div>
+                        <!-- Message -->
+                        <textarea rows="6" placeholder="Your Message"
+                            class="w-full px-4 py-2 border rounded text-sm focus:outline-none focus:ring-1 focus:ring-red-500"></textarea>
+
+                        <!-- Submit Button -->
+                        <div class="flex justify-end">
+                            <button type="submit"
+                                class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded text-sm transition">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Footer -->
+        <footer class="px-6 md:px-12 lg:px-24 py-10 bg-black items-center">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-20 md:flex md:flex-row md:justify-center">
+
+                <!-- Exclusive -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white">Exclusive</h2>
+                    <p class="mb-2 text-sm text-gray-300">Subscribe</p>
+                    <p class="mb-4 text-sm text-gray-300">Get 10% off your first order</p>
+                    <div class="relative">
+                        <input type="email" placeholder="Enter your email"
+                            class="w-full pr-10 px-3 py-2 text-sm text-black rounded">
+                        <button class="absolute top-1/2 right-2 -translate-y-1/2 text-black">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Support</h2>
+                    <p class="text-sm mb-1 text-gray-300">DH 1515, Bangladesh.</p>
+                    <p class="text-sm mb-1 text-gray-300">exclusive@gmail.com</p>
+                    <p class="text-sm mb-1 text-gray-300">111 Bijoy sarani, Dhaka,</p>
+                    <p class="text-sm text-gray-300">+88015-88888-9999</p>
+                </div>
+
+                <!-- Account -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Account</h2>
+                    <ul class="space-y-1 text-sm">
+                        <li><a href="#" class="hover:underline text-gray-300">My Account</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Login / Register</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Cart</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Wishlist</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Shop</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Link -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Quick Link</h2>
+                    <ul class="space-y-1 text-sm">
+                        <li><a href="#" class="hover:underline text-gray-300">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Terms Of Use</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">FAQ</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Download App -->
+                <div class="col-span-1 sm:col-span-2 lg:col-span-2">
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Download App</h2>
+                    <p class="text-sm mb-2 text-gray-300">Save ₹3 with App New User Only</p>
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="images/Qrcode 1.png" alt="QR Code" class="w-16 h-16 rounded bg-white" />
+                        <div class="flex flex-col gap-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                alt="Play Store" class="w-28 h-auto" />
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="App Store" class="w-28 h-auto" />
+                        </div>
+                    </div>
+                    <div class="flex gap-4 text-lg">
+                        <a href="#"><i class="fab fa-facebook-f hover:text-gray-400"></i></a>
+                        <a href="#"><i class="fab fa-twitter hover:text-gray-400"></i></a>
+                        <a href="#"><i class="fab fa-instagram hover:text-gray-400"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in hover:text-gray-400"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center text-sm mt-10 text-gray-300 border-t border-gray-300 pt-4">
+                <i class="fa-regular fa-copyright"></i> Copyright Rimel 2022. All right reserved
+            </div>
+        </footer>
+
+
+
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

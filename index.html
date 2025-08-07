@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exclusive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#ef4444",
+                        secondary: "#000055",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body>
+    <section class="HomePage">
+        <!-- Top Banner -->
+        <div
+            class="bg-black w-full py-3 px-4 flex flex-col md:flex-row items-center justify-center md:justify-between text-white text-sm md:text-base relative z-10">
+            <p class="text-center mb-2 md:mb-0">
+                Summer Sale For All Swim Suits And Free Express Delivery –
+                <span class="font-semibold text-yellow-400">OFF 50%</span>!
+                <button class="underline font-bold ml-1 hover:text-yellow-300 transition">Shop Now</button>
+            </p>
+            <div class="absolute top-2 right-4 md:static">
+                <select
+                    class="bg-black border border-gray-600 text-white px-2 py-1 rounded focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Gujarati</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Header Navbar -->
+        <header class="w-full border-b shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center py-4">
+
+                    <!-- Logo -->
+                    <div class="text-2xl font-bold text-gray-900">Exclusive</div>
+
+                    <!-- Desktop Nav Links -->
+                    <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-700">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="Contact.html" class="nav-link">Contact</a>
+                        <a href="About.html" class="nav-link">About</a>
+                        <a href="signup.html" class="nav-link">Sign Up</a>
+                    </nav>
+
+                    <!-- Right Section -->
+                    <div class="flex items-center space-x-4">
+
+                        <!-- Search -->
+                        <div class="hidden md:flex items-center bg-gray-100 rounded-md px-3 py-1">
+                            <input type="text" placeholder="Search..."
+                                class="bg-transparent outline-none text-sm w-40 placeholder:text-gray-500" />
+                            <i class="fas fa-search text-gray-600"></i>
+                        </div>
+
+                        <!-- Icons -->
+                        <div class="flex items-center space-x-3 text-xl text-gray-700">
+                            <i class="fas fa-heart hover:text-red-600 cursor-pointer"></i>
+                            <i class="fas fa-cart-shopping hover:text-green-600 cursor-pointer"></i>
+                        </div>
+
+                        <!-- Hamburger Button -->
+                        <button id="menuToggle" class="md:hidden text-2xl ml-2">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-2">
+                <a href="#" class="block nav-link">Home</a>
+                <a href="#" class="block nav-link">Contact</a>
+                <a href="#" class="block nav-link">About</a>
+                <a href="#" class="block nav-link">Sign Up</a>
+
+                <div class="flex items-center bg-gray-100 rounded-md px-3 py-1 mt-2">
+                    <input type="text" placeholder="Search..."
+                        class="bg-transparent outline-none text-sm w-full placeholder:text-gray-500" />
+                    <i class="fas fa-search text-gray-600"></i>
+                </div>
+
+                <div class="flex space-x-4 text-xl text-gray-700 pt-2">
+                    <i class="fas fa-heart hover:text-red-600 cursor-pointer"></i>
+                    <i class="fas fa-cart-shopping hover:text-green-600 cursor-pointer"></i>
+                </div>
+            </div>
+        </header>
+
+
+        <div class="flex flex-col md:flex-row max-w-7xl mx-auto mt-8 md:px-4 gap-4 items-center">
+            <!-- Sidebar Categories -->
+            <aside class="w-full md:w-1/4 border border-gray-200 rounded-md">
+                <ul class="divide-y divide-gray-200 text-gray-700 font-medium">
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Woman's Fashion <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Men's Fashion <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Electronics <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Home & Lifestyle <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Medicine <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Sports & Outdoor <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Baby’s & Toys <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Groceries & Pets <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                    <li class="flex justify-between items-center px-4 py-3 hover:bg-gray-50 cursor-pointer">
+                        Health & Beauty <i class="fas fa-chevron-right text-sm"></i>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Banner Section -->
+            <div class="w-full md:w-3/4 relative md:px-12 py-20">
+                <div class="rounded-md overflow-hidden shadow-md">
+                    <img src="images/Frame 560.png" alt="iPhone Banner" class="w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- <div class="flex flex-col md:flex-row max-w-7xl mx-auto mt-8 px-4 gap-4 items-center">
+            <div class="h-8 rounded-md w-4 bg-red-500"></div>
+            <p class="text-red-500 font-bold">Today's</p>
+        </div>
+
+        <div class="flex flex-col md:flex-row max-w-7xl mx-auto mt-8 px-4 gap-4 items-center">
+            <h1>Flash Sales</h1>
+        </div> -->
+
+        <!-- Flash Sale Section -->
+        <section class="px-4 py-10 max-w-7xl mx-auto">
+            <div class="mb-6">
+                <div class="flex items-center gap-2 text-primary font-medium">
+                    <div class="w-2 h-6 bg-primary rounded-sm"></div>
+                    <span>Today's</span>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mt-2">
+                    <h2 class="text-3xl font-bold">Flash Sales</h2>
+                    <!-- Countdown -->
+                    <div class="flex gap-6 mt-4 sm:mt-0 text-center text-black">
+                        <div>
+                            <p class="text-xl font-bold">03</p>
+                            <p class="text-sm">Days</p>
+                        </div>
+                        <div>
+                            <p class="text-xl font-bold">23</p>
+                            <p class="text-sm">Hours</p>
+                        </div>
+                        <div>
+                            <p class="text-xl font-bold">19</p>
+                            <p class="text-sm">Minutes</p>
+                        </div>
+                        <div>
+                            <p class="text-xl font-bold">56</p>
+                            <p class="text-sm">Seconds</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Cards -->
+            <div id="products-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="relative group bg-gray-100 rounded-lg p-4">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-40%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/g92-2-500x500 1.png" alt="Gamepad" class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">HAVIT HV-G92 Gamepad</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$120</span>
+                        <span class="text-gray-400 line-through">$160</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ★(88)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-35%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/ak-900-01-500x500 1.png" alt="Keyboard" class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">AK-900 Wired Keyboard</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$960</span>
+                        <span class="text-gray-400 line-through">$1160</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ☆ (75)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-30%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/g27cq4-500x500 1.png" alt="Keyboard" class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">IPS LCD Gaming Monitor</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$370</span>
+                        <span class="text-gray-400 line-through">$400</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ★ (99)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-25%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png" alt="Keyboard"
+                        class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">S-Series Comfort Chair</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$375</span>
+                        <span class="text-gray-400 line-through">$400</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ☆ (75)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+                <!-- More cards can be added like above -->
+
+                <!-- Hidden Cards -->
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4 extra-card hidden">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-40%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/g92-2-500x500 1.png" alt="Gamepad" class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">HAVIT HV-G92 Gamepad</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$120</span>
+                        <span class="text-gray-400 line-through">$160</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ★(88)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4 extra-card hidden">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-35%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/ak-900-01-500x500 1.png" alt="Keyboard" class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">AK-900 Wired Keyboard</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$960</span>
+                        <span class="text-gray-400 line-through">$1160</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ☆ (75)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4 extra-card hidden">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-30%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/g27cq4-500x500 1.png" alt="Keyboard" class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">IPS LCD Gaming Monitor</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$370</span>
+                        <span class="text-gray-400 line-through">$400</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ★ (99)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+                <div class="relative group bg-gray-100 rounded-lg p-4 extra-card hidden">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="bg-red-500 text-white text-xs px-2 py-1 rounded">-25%</span>
+                        <div class="flex space-x-2">
+                            <button class="text-gray-600 hover:text-red-500"><i class="fas fa-heart"></i></button>
+                            <button class="text-gray-600 hover:text-blue-500"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <img src="images/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png" alt="Keyboard"
+                        class="mx-auto h-32 object-contain" />
+                    <h3 class="mt-4 text-sm font-medium text-center">S-Series Comfort Chair</h3>
+                    <div class="text-center mt-2 space-x-2">
+                        <span class="text-red-600 font-bold">$375</span>
+                        <span class="text-gray-400 line-through">$400</span>
+                    </div>
+                    <div class="text-center text-yellow-500 text-sm mt-1">★ ★ ★ ★ ☆ (75)</div>
+                    <button class="hidden group-hover:block w-full mt-4 bg-black text-white py-2 rounded">Add To
+                        Cart</button>
+                </div>
+
+
+            </div>
+
+            <!-- View All Products Button -->
+            <div class="text-center mt-8">
+                <button onclick="showAllCards()" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded">
+                    View All Products
+                </button>
+            </div>
+        </section>
+
+        <!-- Font Awesome for Icons -->
+        <script src="https://kit.fontawesome.com/2f408b8b5d.js" crossorigin="anonymous"></script>
+
+
+
+
+
+        <div class="max-w-7xl mx-auto px-4 my-10">
+            <hr class="border-t-2 border-gray-200 mb-6">
+            <div class="mb-6 my-10">
+                <p class="text-red-500 font-semibold flex items-center gap-2">
+                    <span class="w-2 h-6 bg-red-500 inline-block rounded-sm"></span> Categories
+                </p>
+                <h2 class="text-2xl font-bold mt-2">Browse By Category</h2>
+            </div>
+
+            <!-- Cards container -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 mt-12 mb-12">
+                <!-- Card -->
+                <div
+                    class="border rounded-lg text-center py-6 transition-all duration-300 hover:bg-red-500 hover:text-white cursor-pointer">
+                    <i class="fa-solid fa-mobile-screen-button text-2xl mb-2"></i>
+                    <p class="font-medium">Phones</p>
+                </div>
+
+                <div
+                    class="border rounded-lg text-center py-6 transition-all duration-300 hover:bg-red-500 hover:text-white cursor-pointer">
+                    <i class="fa-solid fa-desktop text-2xl mb-2"></i>
+                    <p class="font-medium">Computers</p>
+                </div>
+
+                <div
+                    class="border rounded-lg text-center py-6 transition-all duration-300 hover:bg-red-500 hover:text-white cursor-pointer">
+                    <i class="fa-solid fa-clock text-2xl mb-2"></i>
+                    <p class="font-medium">SmartWatch</p>
+                </div>
+
+                <div
+                    class="border rounded-lg text-center py-6 transition-all duration-300 hover:bg-red-500 hover:text-white cursor-pointer">
+                    <i class="fa-solid fa-camera text-2xl mb-2"></i>
+                    <p class="font-medium">Camera</p>
+                </div>
+
+                <div
+                    class="border rounded-lg text-center py-6 transition-all duration-300 hover:bg-red-500 hover:text-white cursor-pointer">
+                    <i class="fa-solid fa-headphones text-2xl mb-2"></i>
+                    <p class="font-medium">HeadPhones</p>
+                </div>
+
+                <div
+                    class="border rounded-lg text-center py-6 transition-all duration-300 hover:bg-red-500 hover:text-white cursor-pointer ">
+                    <i class="fa-solid fa-gamepad text-2xl mb-2"></i>
+                    <p class="font-medium">Gaming</p>
+                </div>
+            </div>
+            <hr class="border-t-2 border-gray-200 mt-12 mb-12">
+        </div>
+
+
+
+        <section class="px-4 py-10 max-w-7xl mx-auto my-10">
+
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <div class="flex items-center text-red-500 font-semibold space-x-2">
+                        <span class="w-2 h-6 bg-red-500 rounded-sm"></span>
+                        <span>This Month</span>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold mt-2">Best Selling Products</h2>
+                </div>
+                <button class="bg-red-500 text-white px-5 py-2 rounded hover:bg-red-600">
+                    View All
+                </button>
+            </div>
+
+            <!-- Product Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+                <!-- Single Product Card -->
+                <div class="bg-white p-4 rounded-lg shadow relative group hover:shadow-lg">
+                    <div class="relative">
+                        <img src="images/672462_ZAH9D_5626_002_100_0000_Light-The-North-Face-x-Gucci-coat 1.png"
+                            alt="coat" class="w-full h-48 object-contain" />
+                        <button class="absolute top-2 right-2 text-xl text-gray-500 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="absolute top-10 right-2 text-xl text-gray-500 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                        <!-- Add to Cart button -->
+                        <button
+                            class="absolute bottom-2 left-1/2 transform -translate-x-1/2 bg-red-500 text-white text-sm px-4 py-2 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-sm font-medium">The north coat</h3>
+                        <div class="mt-1 flex items-center space-x-2">
+                            <span class="text-red-500 font-bold">$260</span>
+                            <span class="text-gray-400 line-through">$360</span>
+                        </div>
+                        <div class="flex items-center text-yellow-500 mt-2 text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="text-gray-600 ml-2">(65)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat the same card for other products with different content -->
+
+                <!-- Example: Gucci bag -->
+                <div class="bg-white p-4 rounded-lg shadow relative group hover:shadow-lg">
+                    <div class="relative">
+                        <img src="images/547953_9C2ST_8746_001_082_0000_Light-Gucci-Savoy-medium-duffle-bag 1.png"
+                            alt="bag" class="w-full h-48 object-contain" />
+                        <button class="absolute top-2 right-2 text-xl text-gray-500 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="absolute top-10 right-2 text-xl text-gray-500 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                        <button
+                            class="absolute bottom-2 left-1/2 transform -translate-x-1/2 bg-red-500 text-white text-sm px-4 py-2 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-sm font-medium">Gucci duffle bag</h3>
+                        <div class="mt-1 flex items-center space-x-2">
+                            <span class="text-red-500 font-bold">$960</span>
+                            <span class="text-gray-400 line-through">$1160</span>
+                        </div>
+                        <div class="flex items-center text-yellow-500 mt-2 text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span class="text-gray-600 ml-2">(65)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RGB CPU Cooler -->
+                <div class="bg-white p-4 rounded-lg shadow relative group hover:shadow-lg">
+                    <div class="relative">
+                        <img src="images/gammaxx-l240-argb-1-500x500 1.png" alt="cooler"
+                            class="w-full h-48 object-contain" />
+                        <button class="absolute top-2 right-2 text-xl text-gray-500 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="absolute top-10 right-2 text-xl text-gray-500 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                        <button
+                            class="absolute bottom-2 left-1/2 transform -translate-x-1/2 bg-red-500 text-white text-sm px-4 py-2 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-sm font-medium">RGB liquid CPU Cooler</h3>
+                        <div class="mt-1 flex items-center space-x-2">
+                            <span class="text-red-500 font-bold">$160</span>
+                            <span class="text-gray-400 line-through">$170</span>
+                        </div>
+                        <div class="flex items-center text-yellow-500 mt-2 text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span class="text-gray-600 ml-2">(65)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bookshelf -->
+                <div class="bg-white p-4 rounded-lg shadow relative group hover:shadow-lg">
+                    <div class="relative">
+                        <img src="images/sam-moghadam-khamseh-L_7MQsHl_aU-unsplash 1.png" alt="bookshelf"
+                            class="w-full h-48 object-contain" />
+                        <button class="absolute top-2 right-2 text-xl text-gray-500 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button class="absolute top-10 right-2 text-xl text-gray-500 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                        <button
+                            class="absolute bottom-2 left-1/2 transform -translate-x-1/2 bg-red-500 text-white text-sm px-4 py-2 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-sm font-medium">Small BookSelf</h3>
+                        <div class="mt-1 flex items-center space-x-2">
+                            <span class="text-red-500 font-bold">$360</span>
+                        </div>
+                        <div class="flex items-center text-yellow-500 mt-2 text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="text-gray-600 ml-2">(65)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="px-4 py-10 max-w-7xl mx-auto flex justify-center items-center">
+            <div
+                class="w-[90%] max-w-6xl bg-gradient-to-r from-black via-zinc-900 to-black text-white rounded-xl overflow-hidden border-4 border-blue-500 flex flex-col md:flex-row p-6 md:p-10 items-center justify-between my-10">
+
+                <!-- Left Side Content -->
+                <div class="md:w-1/2 space-y-5 text-center md:text-left">
+                    <p class="text-green-400 font-semibold text-sm">Categories</p>
+                    <h2 class="text-3xl md:text-4xl font-bold leading-tight">
+                        Enhance Your <br />
+                        Music Experience
+                    </h2>
+
+                    <!-- Countdown Timer -->
+                    <div class="flex justify-center md:justify-start gap-4 pt-4">
+                        <div class="bg-white text-black rounded-full p-3 text-center w-16">
+                            <p class="font-bold text-lg">23</p>
+                            <p class="text-xs">Hours</p>
+                        </div>
+                        <div class="bg-white text-black rounded-full p-3 text-center w-16">
+                            <p class="font-bold text-lg">05</p>
+                            <p class="text-xs">Days</p>
+                        </div>
+                        <div class="bg-white text-black rounded-full p-3 text-center w-16">
+                            <p class="font-bold text-lg">59</p>
+                            <p class="text-xs">Minutes</p>
+                        </div>
+                        <div class="bg-white text-black rounded-full p-3 text-center w-16">
+                            <p class="font-bold text-lg">35</p>
+                            <p class="text-xs">Seconds</p>
+                        </div>
+                    </div>
+
+                    <!-- Button -->
+                    <button
+                        class="mt-6 bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-md shadow-md transition-all duration-300">
+                        Buy Now!
+                    </button>
+                </div>
+
+                <!-- Product Image -->
+                <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+                    <img src="images/Frame 694.png" alt="Speaker" class="max-h-64 object-contain" />
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <section class="max-w-7xl mx-auto px-4 py-10">
+            <div class="flex items-center text-red-500 font-semibold space-x-2">
+                <span class="w-2 h-6 bg-red-500 rounded-sm"></span>
+                <span>Our Products</span>
+            </div>
+            <h2 class="text-3xl font-bold mb-20">Explore Our Products</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Card START -->
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <!-- Icons -->
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+
+                    <!-- Product Image -->
+                    <img src="images/Explore-Products/71RdoeXxtrL 1.png" alt="Product"
+                        class="w-full h-48 object-contain p-4">
+
+                    <!-- Add to Cart button -->
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+
+                    <!-- Product Info -->
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">Breed Dry Dog Food</h3>
+                        <p class="text-red-600 font-bold">$100</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(35)</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card END -->
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/eos-250d-03-500x500 1.png" alt="Product"
+                        class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">Canon EOS DSLR Camera</h3>
+                        <p class="text-red-600 font-bold">$360</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(98)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/ideapad-gaming-3i-01-500x500 1.png" alt="Product"
+                        class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">ASUS FHD Gaming Laptop</h3>
+                        <p class="text-red-600 font-bold">$700</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(325)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/eos-250d-03-500x500 1.png" alt="Product"
+                        class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">Canon EOS DSLR Camera</h3>
+                        <p class="text-red-600 font-bold">$360</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(98)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/New-Mercedes-Benz-Gtr-Licensed-Ride-on-Car-Kids-Electric-Toy-Car 1.png"
+                        alt="Product" class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">Kids Electric Car</h3>
+                        <p class="text-red-600 font-bold">$960</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(65)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/Copa_Sense 1.png" alt="Product"
+                        class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">Jr. Zoom Soccer Cleats</h3>
+                        <p class="text-red-600 font-bold">$1160</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(35)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/GP11_PRD3 1.png" alt="Product"
+                        class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">GP11 Shooter USB Gamepad</h3>
+                        <p class="text-red-600 font-bold">$660</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(98)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div
+                    class="relative bg-white border rounded-xl shadow hover:shadow-lg transition group overflow-hidden">
+                    <div class="absolute top-2 right-2 flex flex-col gap-2 z-10">
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-red-500">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <button
+                            class="w-8 h-8 bg-white rounded-full shadow flex items-center justify-center text-gray-600 hover:text-blue-500">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <img src="images/Explore-Products/698717_Z8A1X_3475_001_100_0000_Light-Reversible-quilted-satin-jacket 1.png"
+                        alt="Product" class="w-full h-48 object-contain p-4">
+                    <button
+                        class="absolute bottom-0 left-0 w-full py-2 bg-black text-white text-sm font-semibold opacity-0 group-hover:opacity-100 transition duration-300">
+                        Add To Cart
+                    </button>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold mb-1">Quilted Satin Jacket</h3>
+                        <p class="text-red-600 font-bold">$660</p>
+                        <div class="flex items-center text-yellow-400 text-sm mt-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(55)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- View All Button -->
+            <div class="text-center mt-10">
+                <button class="px-6 py-2 bg-red-600 text-white font-semibold rounded hover:bg-red-700 transition">
+                    View All Products
+                </button>
+            </div>
+        </section>
+
+
+
+
+        <!-- Section Title -->
+        <section class="max-w-7xl mx-auto px-4 py-12">
+            <div class="mb-6">
+                <p class="text-sm font-semibold text-red-600 flex items-center gap-2">
+                    <span class="w-2 h-4 bg-red-600 rounded-sm"></span>
+                    Featured
+                </p>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">New Arrival</h2>
+            </div>
+
+            <!-- Cards Grid Section -->
+            <section class="min-h-screen flex justify-center items-center px-4 py-10">
+                <div class="flex flex-col lg:flex-row gap-4 max-w-7xl w-full">
+                    <!-- Left Big Card -->
+                    <div class="w-full lg:w-[570px] h-[600px] bg-black rounded-lg flex flex-col overflow-hidden">
+                        <img src="images/ps5-slim-goedkope-playstation_large 1.png" alt="PlayStation 5"
+                            class="w-full h-[400px] object-contain bg-black">
+                        <div class="p-5 text-white font-bold">
+                            <h2 class="text-2xl font-semibold mb-2">PlayStation 5</h2>
+                            <p class="text-sm mb-4">Black and White version of the PS5 coming out on sale.</p>
+                            <a href="#"
+                                class="bg-white text-black px-4 py-2 text-sm font-medium rounded hover:bg-gray-200 transition">Shop
+                                Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Right Side Cards -->
+                    <div class="flex flex-col gap-4">
+                        <!-- Top Right Big Card -->
+                        <div class="w-full lg:w-[570px] h-[284px] bg-black rounded-lg flex overflow-hidden">
+                            <img src="images/attractive-woman-wearing-hat-posing-black-background 1.png"
+                                alt="Women's Collection" class="w-[50%] h-full object-contain bg-black">
+                            <div class="p-5 flex flex-col justify-center text-white font-bold">
+                                <h2 class="text-xl font-semibold mb-2 ">Women’s Collections</h2>
+                                <p class="text-sm mb-4">Featured woman collections that give you another vibe.</p>
+                                <a href="#"
+                                    class="bg-white text-black px-4 py-2 text-sm font-medium rounded hover:bg-gray-200 transition">Shop
+                                    Now</a>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Two Cards -->
+                        <div class="flex gap-4">
+                            <!-- Card 1 -->
+                            <div class="w-[270px] h-[284px] bg-black rounded-lg flex flex-col overflow-hidden">
+                                <img src="images/69-694768_amazon-echo-png-clipart-transparent-amazon-echo-png 1.png"
+                                    alt="Speakers" class="w-full h-[160px] object-contain bg-black">
+                                <div class="p-4 text-white font-bold">
+                                    <h2 class="text-lg font-semibold mb-2">Speakers</h2>
+                                    <p class="text-sm mb-3">Amazon wireless speakers</p>
+                                    <a href="#"
+                                        class="bg-white text-black px-4 py-2 text-sm font-medium rounded hover:bg-gray-200 transition">Shop
+                                        Now</a>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="w-[270px] h-[284px] bg-black rounded-lg flex flex-col overflow-hidden">
+                                <img src="images/652e82cd70aa6522dd785109a455904c.png" alt="Perfume"
+                                    class="w-full h-[160px] object-contain bg-black">
+                                <div class="p-4 text-white font-bold">
+                                    <h2 class="text-lg font-semibold mb-2 text-white font-bold">Perfume</h2>
+                                    <p class="text-sm mb-3">GUCCI INTENSE OUD EDP</p>
+                                    <a href="#"
+                                        class="bg-white text-black px-4 py-2 text-sm font-medium rounded hover:bg-gray-200 transition">Shop
+                                        Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Features Section -->
+            <div class="grid grid-cols-1 md:grid-cols-3 text-center mt-12 gap-6 px-4">
+                <!-- Feature 1 -->
+                <div class="flex flex-col items-center transition-all duration-300 group cursor-pointer">
+                    <div class="rounded-full bg-gray-100 group-hover:bg-black p-5 mb-3 transition-all duration-300">
+                        <i
+                            class="fas fa-truck-fast text-4xl text-black group-hover:text-white transition-all duration-300"></i>
+                    </div>
+                    <h4 class="font-bold group-hover:text-black">FREE AND FAST DELIVERY</h4>
+                    <p class="text-sm text-gray-500 mt-1 group-hover:text-gray-700">Free delivery for all orders over
+                        $140</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="flex flex-col items-center transition-all duration-300 group cursor-pointer">
+                    <div class="rounded-full bg-gray-100 group-hover:bg-black p-5 mb-3 transition-all duration-300">
+                        <i
+                            class="fas fa-headphones text-4xl text-black group-hover:text-white transition-all duration-300"></i>
+                    </div>
+                    <h4 class="font-bold group-hover:text-black">24/7 CUSTOMER SERVICE</h4>
+                    <p class="text-sm text-gray-500 mt-1 group-hover:text-gray-700">Friendly 24/7 customer support</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="flex flex-col items-center transition-all duration-300 group cursor-pointer">
+                    <div class="rounded-full bg-gray-100 group-hover:bg-black p-5 mb-3 transition-all duration-300">
+                        <i
+                            class="fas fa-arrow-rotate-left text-4xl text-black group-hover:text-white transition-all duration-300"></i>
+                    </div>
+                    <h4 class="font-bold group-hover:text-black">MONEY BACK GUARANTEE</h4>
+                    <p class="text-sm text-gray-500 mt-1 group-hover:text-gray-700">We return money within 30 days</p>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+        <!-- Footer -->
+        <footer class="px-6 md:px-12 lg:px-24 py-10 bg-black items-center">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-20 md:flex md:flex-row md:justify-center">
+
+                <!-- Exclusive -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white">Exclusive</h2>
+                    <p class="mb-2 text-sm text-gray-300">Subscribe</p>
+                    <p class="mb-4 text-sm text-gray-300">Get 10% off your first order</p>
+                    <div class="relative">
+                        <input type="email" placeholder="Enter your email"
+                            class="w-full pr-10 px-3 py-2 text-sm text-black rounded">
+                        <button class="absolute top-1/2 right-2 -translate-y-1/2 text-black">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Support</h2>
+                    <p class="text-sm mb-1 text-gray-300">DH 1515, Bangladesh.</p>
+                    <p class="text-sm mb-1 text-gray-300">exclusive@gmail.com</p>
+                    <p class="text-sm mb-1 text-gray-300">111 Bijoy sarani, Dhaka,</p>
+                    <p class="text-sm text-gray-300">+88015-88888-9999</p>
+                </div>
+
+                <!-- Account -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Account</h2>
+                    <ul class="space-y-1 text-sm">
+                        <li><a href="#" class="hover:underline text-gray-300">My Account</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Login / Register</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Cart</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Wishlist</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Shop</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Link -->
+                <div>
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Quick Link</h2>
+                    <ul class="space-y-1 text-sm">
+                        <li><a href="#" class="hover:underline text-gray-300">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Terms Of Use</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">FAQ</a></li>
+                        <li><a href="#" class="hover:underline text-gray-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Download App -->
+                <div class="col-span-1 sm:col-span-2 lg:col-span-2">
+                    <h2 class="font-bold text-lg mb-3 text-white font-bold">Download App</h2>
+                    <p class="text-sm mb-2 text-gray-300">Save ₹3 with App New User Only</p>
+                    <div class="flex items-center gap-4 mb-4">
+                        <img src="images/Qrcode 1.png" alt="QR Code" class="w-16 h-16 rounded bg-white" />
+                        <div class="flex flex-col gap-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                alt="Play Store" class="w-28 h-auto" />
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="App Store" class="w-28 h-auto" />
+                        </div>
+                    </div>
+                    <div class="flex gap-4 text-lg">
+                        <a href="#"><i class="fab fa-facebook-f hover:text-gray-400"></i></a>
+                        <a href="#"><i class="fab fa-twitter hover:text-gray-400"></i></a>
+                        <a href="#"><i class="fab fa-instagram hover:text-gray-400"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in hover:text-gray-400"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center text-sm mt-10 text-gray-300 border-t border-gray-300 pt-4">
+                <i class="fa-regular fa-copyright"></i> Copyright Rimel 2022. All right reserved
+            </div>
+        </footer>
+
+
+
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+<!-- <div class="text-yellow-400 text-sm mt-1">★ ★ ★ ★ ☆ <span class="text-gray-500 text-xs">(75)</span> -->
+<!-- <i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+<span class="text-gray-600 ml-2">(65)</span> -->
